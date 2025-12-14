@@ -1,0 +1,75 @@
+a[href="donasi.html"] {
+  text-decoration: underline;
+  text-decoration-color: #0ea5e9; 
+  text-decoration-thickness: 2px;
+}
+.doa-list > div:nth-child(even) {
+  background-color: #f0f9ff; 
+}
+.doa-list > div:nth-child(odd) {
+  background-color: #e0f2fe; 
+}
+.btn-donasi:active {
+  transform: scale(0.95);
+  background-color: #0369a1; 
+}
+a.btn-register:active {
+  transform: scale(0.95);
+  background-color: #0369a1; 
+}
+#poster-utama img {
+  height: 16rem; 
+  object-fit: cover;
+}
+@media (min-width: 768px) {
+  #poster-utama img {
+    height: 24rem; 
+  }
+}
+@media (min-width: 1024px) {
+  #poster-utama img {
+    height: 30rem; 
+  }
+}
+
+/* Layout Sidebar Dashboard */
+@media (max-width: 768px) {
+  #sidebar {
+    display: none;
+  }
+  #main-content {
+    margin-left: 0;
+  }
+}
+@media (min-width: 769px) {
+  #sidebar {
+    display: block;
+  }
+  #main-content {
+    margin-left: 16rem;s
+  }
+}
+
+/* Class untuk toggle JS */
+#sidebar.hidden {
+  display: none;
+}
+#main-content.sidebar-hidden {
+  margin-left: 0;
+}
+
+/* Class untuk error validasi */
+.form-error.hidden {
+  display: none;
+}
+.form-error.visible {
+  display: block;
+  color: #e53e3e; 
+  font-size: 0.875rem; 
+  margin-top: 0.25rem; 
+}
+
+/* Class untuk kartu*/
+.info-card.clicked {
+  box-shadow: 0 0 0 4px #7dd3fc; 
+}

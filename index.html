@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Donasi Online</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-800">
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+      <div
+        class="container mx-auto flex items-center justify-between px-6 py-4"
+      >
+        <a href="index.html" class="text-2xl font-bold text-sky-600">
+          DonasiOnline<span class="text-gray-700">.id</span>
+        </a>
+        <nav class="space-x-6 hidden md:flex">
+          <a href="#" class="nav-link hover:text-sky-600 px-2 py-1">Beranda</a>
+          <a href="#" class="nav-link hover:text-sky-600 px-2 py-1">Program</a>
+          <a href="#" class="nav-link hover:text-sky-600 px-2 py-1"
+            >Donasi Saya</a
+          >
+          <a href="#" class="nav-link hover:text-sky-600 px-2 py-1">Berita</a>
+          <a
+            href="login.php"
+            class="nav-link hover:bg-gray-100 text-sky-700 font-semibold px-2 py-1 rounded-lg"
+            >Masuk</a
+          >
+          <a
+            href="register.php"
+            class="nav-link btn-register bg-sky-600 hover:bg-sky-700 text-white font-semibold px-2 py-1 rounded-lg"
+            >Daftar</a
+          >
+        </nav>
+        <button class="md:hidden text-sky-600">☰</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="w-full" id="poster-utama">
+        <img
+          src="https://static.vecteezy.com/system/resources/previews/012/975/416/original/people-with-different-disabilities-waving-hand-free-vector.jpg"
+          alt="Poster Utama"
+          class="w-full h-64 md:h-96 object-cover rounded-none"
+        />
+      </section>
+
+      <section class="py-12 bg-white">
+        <div class="container mx-auto text-center">
+          <h3 class="text-2xl font-bold text-sky-700 mb-6">
+            Raih Keberkahan di Hari Ini!
+          </h3>
+
+          <div class="flex flex-wrap justify-center gap-6">
+            <a
+              href="#"
+              class="flex flex-col items-center w-24 group transition-transform"
+            >
+              <div
+                class="w-16 h-16 rounded-full bg-sky-100 flex items-center justify-center shadow-sm transition-all duration-200 group-hover:shadow-lg"
+              >
+                <img
+                  src="https://cdn-icons-png.freepik.com/512/7264/7264381.png"
+                  alt="Zakat"
+                  class="w-8 h-8"
+                />
+              </div>
+              <p class="mt-2 text-sm font-semibold text-gray-700">Zakat</p>
+            </a>
+
+            <a
+              href="#"
+              class="flex flex-col items-center w-24 group transition-transform"
+            >
+              <div
+                class="w-16 h-16 rounded-full bg-sky-100 flex items-center justify-center shadow-sm transition-all duration-200 group-hover:shadow-lg"
+              >
+                <img
+                  src="https://cdn-icons-png.freepik.com/512/4485/4485248.png"
+                  alt="Infaq"
+                  class="w-8 h-8"
+                />
+              </div>
+              <p class="mt-2 text-sm font-semibold text-gray-700">Infaq</p>
+            </a>
+
+            <a
+              href="#"
+              class="flex flex-col items-center w-24 group transition-transform"
+            >
+              <div
+                class="w-16 h-16 rounded-full bg-sky-100 flex items-center justify-center shadow-sm transition-all duration-200 group-hover:shadow-lg"
+              >
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/3165/3165318.png"
+                  alt="Sedekah Subuh"
+                  class="w-8 h-8"
+                />
+              </div>
+              <p class="mt-2 text-sm font-semibold text-gray-700 text-center">
+                Sedekah Subuh
+              </p>
+            </a>
+
+            <a
+              href="#"
+              class="flex flex-col items-center w-24 group transition-transform"
+            >
+              <div
+                class="w-16 h-16 rounded-full bg-sky-100 flex items-center justify-center shadow-sm transition-all duration-200 group-hover:shadow-lg"
+              >
+                <img
+                  src="https://cdn-icons-png.flaticon.com/512/345/345636.png"
+                  alt="ORTA"
+                  class="w-8 h-8"
+                />
+              </div>
+              <p class="mt-2 text-sm font-semibold text-gray-700">ORTA</p>
+            </a>
+
+            <a
+              href="#"
+              class="flex flex-col items-center w-24 group transition-transform"
+            >
+              <div
+                class="w-16 h-16 rounded-full bg-sky-100 flex items-center justify-center shadow-sm transition-all duration-200 group-hover:shadow-lg"
+              >
+                <img
+                  src="https://img.icons8.com/?size=160&id=GwgdxW6g8LMy&format=png"
+                  alt="Fidyah"
+                  class="w-8 h-8"
+                />
+              </div>
+              <p class="mt-2 text-sm font-semibold text-gray-700">Fidyah</p>
+            </a>
+
+            <a
+              href="#"
+              class="flex flex-col items-center w-24 group transition-transform"
+            >
+              <div
+                class="w-16 h-16 rounded-full bg-sky-100 flex items-center justify-center shadow-sm transition-all duration-200 group-hover:shadow-lg"
+              >
+                <img
+                  src="https://donasi.ayowakaf.com/wp-content/uploads/2022/02/icon_wakaf-01.png"
+                  alt="Wakaf"
+                  class="w-8 h-8"
+                />
+              </div>
+              <p class="mt-2 text-sm font-semibold text-gray-700">Wakaf</p>
+            </a>
+
+            <a
+              href="#"
+              class="flex flex-col items-center w-24 group transition-transform"
+            >
+              <div
+                class="w-16 h-16 rounded-full bg-sky-100 flex items-center justify-center shadow-sm transition-all duration-200 group-hover:shadow-lg"
+              >
+                <img
+                  src="https://cdn-icons-png.freepik.com/512/9995/9995338.png"
+                  alt="Sedekah Jumat"
+                  class="w-8 h-8"
+                />
+              </div>
+              <p class="mt-2 text-sm font-semibold text-gray-700 text-center">
+                Sedekah Jumat
+              </p>
+            </a>
+
+            <a
+              href="#"
+              class="flex flex-col items-center w-24 group transition-transform"
+            >
+              <div
+                class="w-16 h-16 rounded-full bg-gray-200 flex items-center justify-center shadow-sm transition-all duration-200 group-hover:shadow-lg"
+              >
+                <span class="text-2xl font-bold text-gray-600">⋯</span>
+              </div>
+              <p class="mt-2 text-sm font-semibold text-gray-700">Lainnya</p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-12 px-6 bg-white">
+        <div class="container mx-auto">
+          <h3 class="text-2xl font-bold text-sky-700 mb-6 text-center">
+            Penggalangan Dana
+          </h3>
+          <div class="grid md:grid-cols-3 gap-6">
+            <div class="bg-gray-50 border rounded-xl shadow-sm overflow-hidden">
+              <img
+                src="https://d1bpj0tv6vfxyp.cloudfront.net/articles/544253_15-12-2020_17-56-12.jpeg"
+                alt="Program"
+                class="w-full"
+              />
+              <div class="p-4">
+                <h4 class="font-semibold text-gray-800 mb-2">
+                  Bantu Arumi Bisa Sembuh
+                </h4>
+                <p class="text-sm text-gray-600 mb-2">
+                  Terkumpul:
+                  <span class="font-semibold text-sky-700">Rp3.252.285</span>
+                </p>
+                <p class="text-sm text-gray-500 mb-3">22 hari lagi</p>
+                <a
+                  href="donasi.html"
+                  class="btn-donasi bg-sky-600 text-white px-4 py-2 rounded-md hover:bg-sky-700 text-sm"
+                  >Donasi Sekarang</a
+                >
+              </div>
+            </div>
+
+            <div class="bg-gray-50 border rounded-xl shadow-sm overflow-hidden">
+              <img
+                src="https://d1bpj0tv6vfxyp.cloudfront.net/articles/544253_15-12-2020_17-56-12.jpeg"
+                alt="Program"
+                class="w-full"
+              />
+              <div class="p-4">
+                <h4 class="font-semibold text-gray-800 mb-2">
+                  Bantu Nouval Berjuang Untuk Sembuh
+                </h4>
+                <p class="text-sm text-gray-600 mb-2">
+                  Terkumpul:
+                  <span class="font-semibold text-sky-700">Rp25.427.636</span>
+                </p>
+                <p class="text-sm text-gray-500 mb-3">88 hari lagi</p>
+                <a
+                  href="#"
+                  class="btn-donasi bg-sky-600 text-white px-4 py-2 rounded-md hover:bg-sky-700 text-sm"
+                  >Donasi Sekarang</a
+                >
+              </div>
+            </div>
+
+            <div class="bg-gray-50 border rounded-xl shadow-sm overflow-hidden">
+              <img
+                src="https://d1bpj0tv6vfxyp.cloudfront.net/articles/544253_15-12-2020_17-56-12.jpeg"
+                alt="Program"
+                class="w-full"
+              />
+              <div class="p-4">
+                <h4 class="font-semibold text-gray-800 mb-2">
+                  Bantu Anak Kuli Bangunan Sembuh
+                </h4>
+                <p class="text-sm text-gray-600 mb-2">
+                  Terkumpul:
+                  <span class="font-semibold text-sky-700">Rp5.227.226</span>
+                </p>
+                <p class="text-sm text-gray-500 mb-3">120 hari lagi</p>
+                <a
+                  href="#"
+                  class="btn-donasi bg-sky-600 text-white px-4 py-2 rounded-md hover:bg-sky-700 text-sm"
+                  >Donasi Sekarang</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-12 px-6 bg-sky-50">
+        <div class="container mx-auto">
+          <h3 class="text-2xl font-bold text-sky-700 mb-6 text-center">
+            Program Unggulan
+          </h3>
+          <div class="grid md:grid-cols-4 gap-6">
+            <div class="bg-white border rounded-xl shadow-sm p-4 text-center">
+              <h4 class="font-semibold mb-2 text-gray-800">Zakat Penghasilan</h4>
+              <p class="text-sm text-gray-600 mb-3">
+                Terkumpul: Rp2.310.208.171
+              </p>
+              <a href="#" class="text-sky-600 font-medium hover:underline"
+                >Lihat Program</a
+              >
+            </div>
+            <div class="bg-white border rounded-xl shadow-sm p-4 text-center">
+              <h4 class="font-semibold mb-2 text-gray-800">Sedekah Subuh</h4>
+              <p class="text-sm text-gray-600 mb-3">
+                Terkumpul: Rp1.658.990.080
+              </p>
+              <a href="#" class="text-sky-600 font-medium hover:underline"
+                >Lihat Program</a
+              >
+            </div>
+            <div class="bg-white border rounded-xl shadow-sm p-4 text-center">
+              <h4 class="font-semibold mb-2 text-gray-800">Wakaf Pembangunan</h4>
+              <p class="text-sm text-gray-600 mb-3">Terkumpul: Rp67.549.466</p>
+              <a href="#" class="text-sky-600 font-medium hover:underline"
+                >Lihat Program</a
+              >
+            </div>
+            <div class="bg-white border rounded-xl shadow-sm p-4 text-center">
+              <h4 class="font-semibold mb-2 text-gray-800">
+                Gerakan Yatim Bisa Makan
+              </h4>
+              <p class="text-sm text-gray-600 mb-3">Terkumpul: Rp16.402.102</p>
+              <a href="#" class="text-sky-600 font-medium hover:underline"
+                >Lihat Program</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-12 px-6 bg-white">
+        <div class="container mx-auto">
+          <h3 class="text-2xl font-bold text-sky-700 mb-6 text-center">
+            Doa-doa #PejuangKebaikan
+          </h3>
+          <div class="space-y-4 max-w-2xl mx-auto doa-list">
+            <div class="border rounded-lg p-4 bg-sky-50">
+              <p class="font-semibold text-gray-700 mb-1">Jajang Kalapa</p>
+              <p class="text-gray-600 text-sm mb-2">
+                “Semoga berkah untuk abahnya.”
+              </p>
+              <span class="text-xs text-gray-500">13 menit yang lalu</span>
+            </div>
+            <div class="border rounded-lg p-4 bg-sky-50">
+              <p class="font-semibold text-gray-700 mb-1">Siti Stabilizer</p>
+              <p class="text-gray-600 text-sm mb-2">
+                “Semoga ade Bramanto bisa lekas sembuh.”
+              </p>
+              <span class="text-xs text-gray-500">37 menit yang lalu</span>
+            </div>
+            <div class="border rounded-lg p-4 bg-sky-50">
+              <p class="font-semibold text-gray-700 mb-1">Reyhan Wangsaf</p>
+              <p class="text-gray-600 text-sm mb-2">
+                “Semoga Allah memberi keberkahan di setiap langkah.”
+              </p>
+              <span class="text-xs text-gray-500">44 menit yang lalu</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="bg-sky-700 text-white text-center py-8">
+      <p class="text-sm mb-2">
+        &copy; 2025 DonasiOnline.id — Semua Hak Dilindungi
+      </p>
+      <a href="#" class="text-xs"
+        >Privacy Policy | Terms of Service | Refund Policy</a
+      >
+    </footer>
+
+    <script src="assets/js/script.js" defer></script>
+  </body>
+</html>
